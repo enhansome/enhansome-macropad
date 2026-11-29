@@ -778,7 +778,7 @@
             "id": 629565919,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2025-07-26T17:37:42Z",
+            "last_commit": "2026-11-28T18:01:56Z",
             "open_issues": 0,
             "owner": "DJDevon3",
             "repo": "My_Circuit_Python_Projects",
@@ -1130,7 +1130,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:29:46.326Z",
+    "last_updated": "2026-11-29T02:37:06.234Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome applications, macros, 3D printed cases, guides, and more for the Adafruit rp2040 MacroPad.",

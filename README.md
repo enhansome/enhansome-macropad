@@ -102,7 +102,7 @@ Looking to get more out of your MacroPad and build upon the default Adafruit Mac
 * [Macros for Blender, Safari, MIDI drum kit, generic number pad and Zoom](https://github.com/deckerego/MacroPad_Hotkeys) ⭐ 56 | 🐛 0 | 🌐 Python | 📅 2026-09-07 by deckerego
 * Macros including a [universal numpad, macOS media control keys, Zoom, and Webex macros](https://github.com/armccoy/macropad-rp2040-hotkeys) ⭐ 31 | 🐛 0 | 🌐 Python | 📅 2026-05-04 by armccoy
 * A collection of macros for Windows and macOS that includes a [universal numpad, macOS media control keys, Zoom, Webex, Discord, Sea of Thieves, and more](https://github.com/armccoy/macropad-rp2040-hotkeys) ⭐ 31 | 🐛 0 | 🌐 Python | 📅 2026-05-04 by armccoy.
-* [YouTube macros for Microsoft Windows](https://github.com/DJDevon3/My_Circuit_Python_Projects/blob/main/Boards/raspberrypi/Adafruit%20Macropad%20RP2040/Jons%20Macropad/macros/win-youtube.py) ⭐ 20 | 🐛 0 | 🌐 Python | 📅 2025-07-26 by DJDevon3
+* [YouTube macros for Microsoft Windows](https://github.com/DJDevon3/My_Circuit_Python_Projects/blob/main/Boards/raspberrypi/Adafruit%20Macropad%20RP2040/Jons%20Macropad/macros/win-youtube.py) ⭐ 20 | 🐛 0 | 🌐 Python | 📅 2026-11-28 by DJDevon3
 * [Vim Macros](https://github.com/CristinaSolana/adafruit-MacroPad-vim-macros) ⭐ 12 | 🐛 0 | 🌐 Python | 📅 2021-08-08 by Cristina Solana
 * macOS macros for [Evernote, Illustrator, Photoshop, Safari, Slack, Twitter, Zoom, and more](https://github.com/andypiper/ada-macropad) ⭐ 10 | 🐛 3 | 🌐 Python | 📅 2024-05-21 by andypiper.
 * [bettermacrosforadafruitmacropad](https://github.com/couchpotatochip21/bettermacrosforadafruitmacropad) ⭐ 9 | 🐛 0 | 🌐 Python | 📅 2024-01-19 adds the ability to show an image when changing macros by couchpotatochip21.
@@ -209,4 +209,4 @@ Last Updated: July 6, 2026
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
